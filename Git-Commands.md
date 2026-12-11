@@ -1,22 +1,44 @@
-What I Learned
+1. git init
+Initializes a new Git repository in the current folder.
 
-Git: Git is a version control system used to track changes in files.
+2. git clone
+Creates a local copy of an existing remote repository.
 
-GitHub: GitHub is an online platform used to store and share projects.
+3. git status
+Displays the current status of files in the repository.
 
-Version Control: It helps track and manage changes in a project.
+4. git add .
+Stages all modified and new files for the next commit.
 
-Repository: A repository stores project files and their history.
+5. git commit -m "message"
+Saves staged changes with a descriptive commit message.
 
-Commit: A commit saves changes with a message.
+6. git push
+Uploads local commits to a remote repository such as GitHub.
 
-Branching: Branching creates a separate working area.
+7. git pull
+Fetches and integrates changes from a remote repository.
 
-Merging: Merging combines changes from different branches.
+8. git log --oneline
+Displays the commit history in a short format.
 
-Cloning: Cloning creates a copy of an existing repository.
+9. git branch
+Lists all available branches in the repository.
 
-Git Push: Push uploads local changes to GitHub.
+10. git switch branch-name
+Switches from the current branch to another branch.
 
-Git Pull: Pull downloads the latest changes from GitHub.
+11. git branch branch-name
+Creates a new branch.
 
+12. git merge branch-name
+Combines changes from another branch into the current branch.
+
+13. git diff
+Displays differences between file versions or working changes.
+
+14. git remote -v
+Displays the URLs of connected remote repositories.
+
+15. git fetch
+Downloads updates from a remote repository without integrating them into the current branch.
