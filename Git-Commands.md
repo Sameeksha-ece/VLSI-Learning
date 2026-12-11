@@ -1,46 +1,22 @@
-1. What is Git?
-Git is a free, open-source version control system used to track changes in files and manage projects.
+What I Learned
 
-2. What is GitHub?
-GitHub is an online platform where developers store their Git repositories, share code, and collaborate with others.
+Git: Git is a version control system used to track changes in files.
 
-3. Difference between Git and GitHub
-Git
+GitHub: GitHub is an online platform used to store and share projects.
 
-Version control software
+Version Control: It helps track and manage changes in a project.
 
-Online hosting platform
+Repository: A repository stores project files and their history.
 
-Works locally
+Commit: A commit saves changes with a message.
 
-Works online
-Github:
-Tracks file changes
+Branching: Branching creates a separate working area.
 
-Stores and shares repositories
+Merging: Merging combines changes from different branches.
 
-Uses commands
+Cloning: Cloning creates a copy of an existing repository.
 
-Provides a web interface
+Git Push: Push uploads local changes to GitHub.
 
-4. What is Version Control?
-Version control is a system that records changes made to files over time. It helps developers track progress, restore previous versions, and collaborate.
-
-5. What is a Repository?
-A repository (repo) is a storage location for project files, folders, and their version history.
-
-6. What is a Commit?
-A commit is a saved snapshot of changes in a Git repository. Every commit has a unique ID and a commit message.
-
-7. What are Branching and Merging?
-Branching: Creating a separate line of development without affecting the main project.
-
-Merging: Combining changes from one branch into another.
-
-8. What is Cloning?
-Cloning means downloading a copy of an existing remote Git repository to your local computer.
-
-9. Difference between Git Push and Git Pull
-Git Push :Uploads local commits to GitHub
-Git Pull:Downloads and integrates remote changes
+Git Pull: Pull downloads the latest changes from GitHub.
 
